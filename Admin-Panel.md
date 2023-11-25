@@ -22,7 +22,7 @@
 
 ![ezgif-4-d5201e6673](https://github.com/DarthTigerson/Hermes/assets/109550180/cf53a656-0688-46b8-a669-fd0861e8ff26)
 
-### How to Change a User's Password
+### How to Reset a User's Password
 - Procedure for changing a user's password.
 
 ### How to Disable a User
