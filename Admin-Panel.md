@@ -1,7 +1,7 @@
-## Users
+# Users
 `A user must be part of a role that has Admin access enabled to use the following features.`
 
-### How to Create a User
+## How to Create a User
 - Click the drop down menu on the top right corner of the screen and select 'Admin'.
 - In the 'User' panel select the '+' button.
 - Enter the following details
@@ -14,7 +14,7 @@
 
 ![ezgif-4-c2e400ffa5](https://github.com/DarthTigerson/Hermes/assets/109550180/01028fd7-1ee3-4cf3-bbc5-71ae2399b1b2)
 
-### How to Edit a User
+## How to Edit a User
 - Click the drop down menu on the top right corner of the screen and select 'Admin'.
 - In the 'User' panel find the user you would like to modify and press the 'Edit' button located on the right hand side.
 - Perform the necessary changes to the user details.
@@ -22,11 +22,26 @@
 
 ![ezgif-4-d5201e6673](https://github.com/DarthTigerson/Hermes/assets/109550180/cf53a656-0688-46b8-a669-fd0861e8ff26)
 
-### How to Reset a User's Password
-- Procedure for changing a user's password.
+## How to Reset a User's Password
+- Click the drop down menu on the top right corner of the screen and select 'Admin'.
+- In the 'User' panel find the user you would like to modify and press the 'Edit' button located on the right hand side.
+- On the bottom of the page select 'Reset Password'.
+- Enter a new password for the user and press 'Update Password'.
 
-### How to Disable a User
-- Steps to disable a user account.
+![ezgif-4-1fb4735ac2](https://github.com/DarthTigerson/Hermes/assets/109550180/036bc2b9-3b79-4d92-8388-58392773a301)
 
-### How a User Can Change Profile Pictures
-- Guide for users on how to change their profile pictures.
+## How to Disable a User
+- Click the drop down menu on the top right corner of the screen and select 'Admin'.
+- In the 'User' panel find the user you would like to modify and press the 'Edit' button located on the right hand side.
+- On the bottom of the page select 'Disable User'.
+- Confirm you would like to disable the user.
+
+![ezgif-1-f50efd7900](https://github.com/DarthTigerson/Hermes/assets/109550180/c41fb322-d64e-4278-98d5-64a8962bcb6d)
+
+## How a to change Profile Pictures
+### User changing their own image
+- Click the drop down menu on the top right corner of the screen and select 'Profile'.
+- Click on the desired Profile Picture and press 'Change Picture' at the bottom of the page.
+
+### Admin User changing Profile Picture of another user
+_Follow instructions in How to 'Edit a User'_
