@@ -47,3 +47,7 @@
 
 ### Admin User changing Profile Picture of another user
 _Follow instructions in How to 'Edit a User'_
+
+# Roles
+
+# HR Teams
