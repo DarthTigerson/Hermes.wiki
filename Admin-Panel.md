@@ -38,10 +38,12 @@
 
 ![ezgif-1-f50efd7900](https://github.com/DarthTigerson/Hermes/assets/109550180/c41fb322-d64e-4278-98d5-64a8962bcb6d)
 
-## How a to change Profile Pictures
+## How to change Profile Pictures
 ### User changing their own image
 - Click the drop down menu on the top right corner of the screen and select 'Profile'.
 - Click on the desired Profile Picture and press 'Change Picture' at the bottom of the page.
+
+![ezgif-1-874851feb3](https://github.com/DarthTigerson/Hermes/assets/109550180/c1be1a19-2c70-4235-a02e-eaf7cb24b96c)
 
 ### Admin User changing Profile Picture of another user
 _Follow instructions in How to 'Edit a User'_
