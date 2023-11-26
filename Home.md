@@ -1,6 +1,9 @@
 Welcome to the Hermes wiki!
 
 # Version History
+## 1.5.5 - Stage 3 SDLC
+- Settings | Email templates are being introduced for users to setup custom emails for onboarding, employee updates, offboarding.
+
 ## 1.5.4 
 - Reporting | Dropdown fields have been optimized to only display inputs associated with at least one employee. For instance, if there are no employees in Malta, the country will not appear in the reporting country list.
 - Reporting | Improvements made to UI
