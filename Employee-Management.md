@@ -1,1 +1,48 @@
-# Employee Management
+# Onboarding
+`A user must be part of a role that has Onboarding access enabled to use the following features.`
+
+## Adding an employee
+- Click the 'Employee' button from the navigation bar.
+- In the 'Employee List' panel select the '+' button.
+- Enter the following details
+  - Basic Information
+    - E-mail
+    - First Name
+    - Last Name
+    - Full Name `This module will auto fill when first name and last name are entered.Teams Panel`
+  - Personal Information
+    - Date of Birth
+    - Gender
+    - Nationality
+    - Country of Origin
+    - Working Country
+    - Personal E-mail `Can be left empty`
+  - Work Profile
+    - Job Title
+    - Direct Managers E-mail
+    - HR Team in Charge
+    - Start Date
+    - End Date `Can be left empty`
+    - Site
+    - Department
+    - Product Code
+    - Brand Code
+    - Business Unit
+    - Business Vertical
+    - Contract
+  - Payroll
+    - Salary Currency
+    - Base Salary
+    - Salary Period
+    - Working Hours
+    - Employment Type
+    - Net Monthly Salary
+    - Change Reason
+    - Increase Percent
+    - Salary Pay Frequency
+  - Supplier
+    - Supplier
+    - Entity to be Billed
+    - Employer
+    - Supplier User E-mail `Can be left empty`
+- Select 'Add User' button.
