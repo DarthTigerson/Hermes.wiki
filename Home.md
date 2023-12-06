@@ -1,6 +1,9 @@
 Welcome to the Hermes wiki!
 
 # Version History
+## 1.6.0 - Stage 1 SDLC
+- Too early to reveal.
+
 ## 1.5.5 - Stage 5 SDLC
 - Settings | Email templates are introduced for users to setup custom emails for onboarding, employee updates, offboarding.
 
